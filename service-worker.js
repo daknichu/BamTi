@@ -1,6 +1,6 @@
-const CACHE = 'bamti-v0436';
+const CACHE = 'bamti-v0437';
 const CORE = ['./', './index.html', './manifest.webmanifest', './restage-full-180.png','./restage-full-192.png','./restage-full-512.png','./night-sky.webp',
-  './details.html','./run-v0436.js','./analytics-config.js','./analytics-v0436.js','./boss-pronunciation-v0427.js','./iconscan-v0434.js','./recognition.js?v=0431', './finder.js', './seeds.json',
+  './details.html','./run-v0437.js','./analytics-config.js','./analytics-v0437.js','./boss-pronunciation-v0427.js','./iconscan-v0437.js','./recognition.js?v=0431', './finder.js', './seeds.json',
   ...['Normal','Crater','Mountaintop','Rotted','Noklateo','Hollow'].map(m => './'+m+'.webp')];
 self.addEventListener('install', event => event.waitUntil(
   caches.open(CACHE).then(cache => cache.addAll(CORE.map(path => new Request(path, {cache: 'reload'})))).then(() => self.skipWaiting())
